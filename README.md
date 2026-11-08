@@ -166,7 +166,8 @@ SDL2 and SDL3 based applications importing `vlang/sdl`.
 - [v](https://github.com/vlang/v) - The language V itself. Simple, fast, safe, compiled language for developing maintainable software.
 - [vas](https://github.com/v420v/vas) - A simple x86-64 assembler written in V.
 - [vbf](https://github.com/vpervenditti/vbf) - A brainfuck interpreter/compiler.
-- [vcc](https://github.com/lemoncmd/vcc) - A C compiler written in V.
+- [vcc (lemoncmd)](https://github.com/lemoncmd/vcc) - Toy C compiler based on chibicc.
+- [vcc (vanadiume)](https://github.com/vanadiume/vcc) - General-purpose C compiler for Linux x86-64.
 - [Vork](https://github.com/Itay2805/Vork) - Alternative V compiler/interpreter written in Python.
 
 ### Operating systems/Kernels
