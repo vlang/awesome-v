@@ -437,6 +437,7 @@ SDL2 and SDL3 based applications importing `vlang/sdl`.
 - [VInstall](https://github.com/malisipi/VInstall) - A cross-platform installer creator.
 - [votp](https://github.com/OdaiGH/votp) - TOTP and HOTP implementation in v.
 - [vpqc](https://github.com/vlang-science/vpqc) - V Post-Quantum Cryptography: pure-V FIPS 203 ML-KEM, FIPS 204/205, X25519+ML-KEM-768 hybrid, and NIST IR 8547 migration tooling.
+- [vschema](https://github.com/gil-silva/vschema) - Fast JSON Schema validation.
 
 ### Web
 
