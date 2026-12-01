@@ -220,6 +220,7 @@ SDL2 and SDL3 based applications importing `vlang/sdl`.
 - [bartender](https://github.com/tobealive/bartender) - Customizable progress indicators for V terminal applications.
 - [boxx](https://github.com/thecodrr/boxx) - Create highly customizable terminal boxes that also look great! 📦
 - [lol](https://github.com/0xLeif/lol) - V version of lolcat (text/character rainbowizer).
+- [libghostty-v](https://github.com/Delta456/libghostty-v) - V bindings for libghostty-vt.
 - [progressbar](https://github.com/Waqar144/progressbar) - An easy to use V library for creating progress bars in cli.
 - [spinners](https://github.com/rhygg/spinners) - Create spinners in your terminal!
 - [termtable](https://github.com/serkonda7/termtable) - V Terminal Tables: Simple and highly customizable library to display tables in the terminal.
