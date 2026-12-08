@@ -11,6 +11,7 @@
 ## Contents
 
 - [Applications](#applications)
+	- [Automotive](#automotive)
 	- [Build Systems](#build-systems)
 	- [Command-line](#command-line)
 	- [Editors](#editors)
@@ -64,6 +65,12 @@
 	- [Contributors](#contributors)
 
 ## Applications
+
+### Automotive
+
+- [arxmodel](https://github.com/MartenH/arxmodel) - AUTOSAR models from many ARXML files: merged by the AUTOSAR merge model, edits written back to the files they came from.
+- [blobly_emb](https://github.com/MartenH/blobly_emb) - Embedded automotive ECU stack: multicore, simulation-first, with no dynamic memory allocation.
+- [blobly_net](https://github.com/MartenH/blobly_net) - Automotive bus tester: live CAN trace with DBC decoding, ECU simulation, UDS/DoIP diagnostics, SOME/IP, and Lua and Python test scripting.
 
 ### Build Systems
 
