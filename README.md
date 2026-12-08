@@ -348,6 +348,7 @@ SDL2 and SDL3 based applications importing `vlang/sdl`.
 - [chalk](https://github.com/etienne-napoleone/chalk) - Colorize strings in the terminal.
 - [cjson](https://github.com/lydiandy/cjson) - Wrap cJSON for vlang.
 - [crayon](https://github.com/thecodrr/crayon) - Paint your terminal output like Picasso. 🖍️🎨
+- [flatxml](https://github.com/MartenH/flatxml) - Flat, zero-copy XML parser, with a merged view over many documents.
 - [iconv](https://github.com/fanlia/iconv) - Wrap iconv for vlang.
 - [pcre2](https://github.com/srackham/pcre2) - Library for processing PCRE regular expressions.
 - [read_xlsx_v](https://github.com/fanlia/read_xlsx_v) - Read xlsx using vlang.
