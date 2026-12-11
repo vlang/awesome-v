@@ -471,6 +471,7 @@ SDL2 and SDL3 based applications importing `vlang/sdl`.
 
 #### Zed
 - [zed-v](https://github.com/lv37/zed-v) - Support for V syntax highlighting in Zed.
+- [zed-vlang](https://github.com/metif12/zed-vlang) - V language support for Zed: syntax highlighting, VLS language server, snippets and tasks.
 
 ### Forums
 
