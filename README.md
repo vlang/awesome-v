@@ -221,7 +221,7 @@ SDL2 and SDL3 based applications importing `vlang/sdl`.
 ### Automation
 
 - [v-webdriver](https://github.com/quaesitor-scientiam/v-webdriver) - A V language implementation of the W3C WebDriver protocol for browser automation.
-- [vrobot](https://github.com/eioo/vrobot) - Desktop automation for V. Only supports Windows.
+- [vrobot](https://github.com/eioo/vrobot) - Desktop automation for V.
 
 ### Command line interface (CLI) / Terminal / Shell
 
