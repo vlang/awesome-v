@@ -25,6 +25,7 @@
 	- [Utilities](#utilities)
 	- [Web](#web)
 - [Libraries](#libraries)
+	- [Artificial intelligence](#artificial-intelligence)
 	- [Audio](#audio)
 	- [Automation](#automation)
 	- [Command line interface (CLI) / Terminal / Shell](#command-line-interface-cli--terminal--shell)
@@ -38,6 +39,7 @@
 	- [IRC](#irc)
 	- [Networking](#networking)
 	- [Operating system](#operating-system)
+	- [Quantum computing](#quantum-computing)
 	- [Scientific computing](#scientific-computing)
 	- [Serial Communications](#serial-communications)
 	- [Telecommunications](#telecommunications)
@@ -212,6 +214,10 @@ SDL2 and SDL3 based applications importing `vlang/sdl`.
 
 ## Libraries
 
+### Artificial intelligence
+
+- [langchainv](https://github.com/vlang-science/langchainv) - Composable language model application framework for V, targeting LangChainGo feature parity.
+
 ### Audio
 
 - [miniaudio](https://github.com/larpon/miniaudio) - Bindings for the excellent miniaudio C audio library.
@@ -321,6 +327,10 @@ SDL2 and SDL3 based applications importing `vlang/sdl`.
 - [vlipboard](https://github.com/asvvvad/vlipboard) - An easy to use wrapper of clipboard with Wayland and Termux support.
 - [winreg](https://github.com/ldedev/WindowsRegistry) - MS Windows Registry API. (WIP)
 
+### Quantum computing
+
+- [vql](https://github.com/vlang-science/vql) - V Quantum Library: pure-V quantum circuits, state-vector/density-matrix/Clifford simulators, QIS metrics, and QEC.
+
 ### Scientific computing
 
 - [vplot](https://github.com/erdetn/vplot) - V wrapper for GNU Plot (`gnuplot_i`).
@@ -333,6 +343,9 @@ SDL2 and SDL3 based applications importing `vlang/sdl`.
 - [vtl.autograd](https://github.com/vlang-science/vtl/tree/main/autograd#readme) - Automatic differentiation module for VTL. Enables gradient computation for machine learning and optimization.
 - [vtl.datasets](https://github.com/vlang-science/vtl/tree/main/datasets#readme) - Datasets module for VTL providing built-in datasets for ML benchmarking and tutorials.
 - [vtl.nn](https://github.com/vlang-science/vtl/tree/main/nn#readme) - Neural Networks module for VTL. Build and train deep learning models with layers, activations, and optimizers.
+- [vdl](https://github.com/vlang-science/vdl) - V Data Library: columnar Series/DataFrames, Arrow IPC, Parquet subset, lazy queries, and vector tables in pure V.
+- [vsciml](https://github.com/vlang-science/vsciml) - Scientific Machine Learning (PINNs, Neural ODEs, FNO/DeepONet, SINDy, UQ) in pure V on top of VSL and VTL.
+- [vsim](https://github.com/vlang-science/vsim) - Physics, robotics, optimal control, and RL simulation in pure V (simulation-only default safety gate).
 - [NeuralNetworks-V-Module](https://github.com/Eliyaan/NeuralNetworks-V-Module) - This is a V module to create neural networks.
 
 ### Serial Communications
@@ -397,6 +410,7 @@ SDL2 and SDL3 based applications importing `vlang/sdl`.
 - [vhs](https://github.com/KevinDaSilvaS/vhs) - Haskell prelude list functions(zip, zipwith, head, etc) implemented in V.
 - [VInstall](https://github.com/malisipi/VInstall) - A cross-platform installer creator.
 - [votp](https://github.com/OdaiGH/votp) - TOTP and HOTP implementation in v.
+- [vpqc](https://github.com/vlang-science/vpqc) - V Post-Quantum Cryptography: pure-V FIPS 203 ML-KEM, FIPS 204/205, X25519+ML-KEM-768 hybrid, and NIST IR 8547 migration tooling.
 
 ### Web
 
@@ -489,6 +503,7 @@ SDL2 and SDL3 based applications importing `vlang/sdl`.
 
 ### IDEs with V
 
+- [studio](https://github.com/vlang-science/studio)
 - [Vide](https://github.com/IsaiahPatton/Vide)
 
 ### Online IDEs with V
