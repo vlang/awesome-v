@@ -217,6 +217,7 @@ SDL2 and SDL3 based applications importing `vlang/sdl`.
 ### Artificial intelligence
 
 - [langchainv](https://github.com/vlang-science/langchainv) - Composable language model application framework for V, targeting LangChainGo feature parity.
+- [luroa-v](https://github.com/ck1387/luroa-v) - Zero-dependency V toolkit for dual-engine AI image (4K DPI) and MiniMax H3 native-audio video shot specs and A2A JSON-RPC payloads.
 
 ### Audio
 
