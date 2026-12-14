@@ -445,6 +445,7 @@ SDL2 and SDL3 based applications importing `vlang/sdl`.
 ### Books
 
 - [Getting Started with V Programming - Navule Pavan Kumar Rao - Packt 2021 Dec](https://www.amazon.com/Getting-Started-Programming-end-end-ebook/dp/B09FKK3JL7/ref=sr_1_1?keywords=Getting+started+with+V+programming&qid=1639480830&sr=8-1) - Introductory book on V.
+- [The V Book](https://metif12.github.io/v-book/) - A complete, example-first guide to V, from the first program to memory, concurrency and shipping one binary. Every example is compiled and run, in 17 languages.
 
 ### Communities
 
