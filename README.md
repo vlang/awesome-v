@@ -414,6 +414,7 @@ SDL2 and SDL3 based applications importing `vlang/sdl`.
 
 ### Web
 
+- [autotouch](https://github.com/Autotouch-AI/autotouch-v) - Official zero-dependency V SDK for the Autotouch AI B2B sales engagement REST API.
 - [blobly](https://github.com/einar-hjortdal/blobly) - Central file server.
 - [jsonrpcv](https://github.com/Te4nick/jsonrpcv) - JSON-RPC 2.0 client+server implementation in pure V.
 - [pico.v](https://github.com/S-YOU/pico.v) - A web server in V based on picoev and picohttpparser.
