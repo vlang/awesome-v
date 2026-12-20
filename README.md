@@ -500,6 +500,10 @@ SDL2 and SDL3 based applications importing `vlang/sdl`.
 - [v-mode](https://github.com/damon-kwok/v-mode) - Emacs major mode for the V programming language.
 - [vlang-mode.el](https://github.com/Naheel-Azawy/vlang-mode.el) - Emacs major mode for the V programming language.
 
+#### Helix
+
+- [Helix](https://github.com/helix-editor/helix) - A post-modern modal text editor with built-in V support via tree-sitter highlighting and the v-analyzer language server.
+
 #### Pulsar
 
 - [language-v](https://packages.pulsar-edit.dev/packages/language-v) - V language support for Atom (port of vscode-vlang) (migrated from atom.io)
