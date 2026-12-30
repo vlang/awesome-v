@@ -303,6 +303,8 @@ SDL2 and SDL3 based applications importing `vlang/sdl`.
 - [vraylib](https://github.com/mohamedLT/vraylib) - A V wrapper for the awesome raylib library.
 - [vraylib](https://github.com/MajorHard/vraylib) - V wrapper (bindings) for raylib, the C game development framework.
 - [wren](https://github.com/larpon/wren) - V wrapper around the excellent Wren scripting language.
+- [steamworks-v](https://github.com/asyncbtd/steamworks-v) - Steamworks API bindings for V.
+- [eos-v](https://github.com/asyncbtd/eos-v) - Epic Online Services API bindings for V.
 
 ### Graphics
 
