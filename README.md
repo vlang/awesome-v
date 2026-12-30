@@ -8,6 +8,8 @@
 
 [V](https://vlang.io/) is a simple, fast, safe, compiled language for developing maintainable software.
 
+To search or filter the GitHub repositories in this list by topic and recent activity, use [Browse Awesome](https://browseawesome.com/lists/awesome-v/).
+
 ## Contents
 
 - [Applications](#applications)
