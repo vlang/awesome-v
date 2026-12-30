@@ -224,6 +224,7 @@ SDL2 and SDL3 based applications importing `vlang/sdl`.
 - [vico_bot](https://github.com/KArjmand/vico_bot) - Lightweight self-hosted AI chatbot with persistent memory and tool calling.
 - [Vieter](https://github.com/ChewingBever/vieter) - Arch Linux repository server & package build system, written in V.
 - [Vlang Benchmarks Visualization](https://github.com/ArtemkaKun/VlangBenchmarksVisualization) - Fancy statistics and plots for *[Is V still fast?](https://fast.vlang.io/)*.
+- [Vlang Science Portal & WASM Fluid Lab](https://github.com/vlang-science/vlang-science.github.io) - Official Vlang Science portal featuring interactive 2D Navier-Stokes and Lattice Boltzmann fluid simulations compiled from pure V to WebAssembly.
 - [vorum](https://github.com/vlang/vorum) - Open-source blogging/forum software written in V.
 - [vox](https://github.com/vox-browser/vox) - Browser engine written 100% in V.
 - [vss](https://github.com/vssio/vss) - Easy-to-use static site generator.
@@ -234,7 +235,9 @@ SDL2 and SDL3 based applications importing `vlang/sdl`.
 ### Artificial intelligence
 
 - [langchainv](https://github.com/vlang-science/langchainv) - Composable language model application framework for V, targeting LangChainGo feature parity.
+- [llama.v](https://github.com/vlang-science/llama.v) - High-performance native LLM and multimodal GGUF inference engine in V (CPU, Vulkan, CUDA, Metal, OpenCL).
 - [luroa-v](https://github.com/ck1387/luroa-v) - Zero-dependency V toolkit for dual-engine AI image (4K DPI) and MiniMax H3 native-audio video shot specs and A2A JSON-RPC payloads.
+- [science-mcp](https://github.com/vlang-science/science-mcp) - Bounded, typed Model Context Protocol (MCP) server and official agent skills for the Vlang Science ecosystem in pure V.
 
 ### Audio
 
@@ -356,8 +359,13 @@ SDL2 and SDL3 based applications importing `vlang/sdl`.
 
 ### Scientific computing
 
+- [jupyter-v-kernel](https://github.com/vlang-science/jupyter-v-kernel) - Jupyter kernel for the V programming language from the Vlang Science ecosystem.
+- [NeuralNetworks-V-Module](https://github.com/Eliyaan/NeuralNetworks-V-Module) - This is a V module to create neural networks.
+- [vdl](https://github.com/vlang-science/vdl) - V Data Library: columnar Series/DataFrames, Arrow IPC, Parquet subset, lazy queries, and vector tables in pure V.
 - [vframes](https://github.com/rodabt/vframes) - Pandas-inspired data manipulation library, built on DuckDB.
 - [vplot](https://github.com/erdetn/vplot) - V wrapper for GNU Plot (`gnuplot_i`).
+- [vsciml](https://github.com/vlang-science/vsciml) - Scientific Machine Learning (PINNs, Neural ODEs, FNO/DeepONet, SINDy, UQ) in pure V on top of VSL and VTL.
+- [vsim](https://github.com/vlang-science/vsim) - Physics, robotics, optimal control, and RL simulation in pure V (simulation-only default safety gate).
 - [vsl](https://github.com/vlang-science/vsl) - A Scientific Library with a great variety of different modules. Although most modules offer pure-V definitions, it also provides modules that wrap known C libraries among other backends that allow high performance computing as an alternative. Also provides opinionated wrappers for OpenBLAS, LAPACKE, MPI, OpenCL among other libraries.
 - [vsl.fft](https://github.com/vlang-science/vsl/tree/main/fft#readme) - Fast Fourier Transform module for VSL. Includes real and complex FFT with multiple backend options.
 - [vsl.ml](https://github.com/vlang-science/vsl/tree/main/ml#readme) - Machine Learning module for VSL with K-means, KNN, linear/logistic regression, SVM, decision trees, random forest, and more.
@@ -367,10 +375,6 @@ SDL2 and SDL3 based applications importing `vlang/sdl`.
 - [vtl.autograd](https://github.com/vlang-science/vtl/tree/main/autograd#readme) - Automatic differentiation module for VTL. Enables gradient computation for machine learning and optimization.
 - [vtl.datasets](https://github.com/vlang-science/vtl/tree/main/datasets#readme) - Datasets module for VTL providing built-in datasets for ML benchmarking and tutorials.
 - [vtl.nn](https://github.com/vlang-science/vtl/tree/main/nn#readme) - Neural Networks module for VTL. Build and train deep learning models with layers, activations, and optimizers.
-- [vdl](https://github.com/vlang-science/vdl) - V Data Library: columnar Series/DataFrames, Arrow IPC, Parquet subset, lazy queries, and vector tables in pure V.
-- [vsciml](https://github.com/vlang-science/vsciml) - Scientific Machine Learning (PINNs, Neural ODEs, FNO/DeepONet, SINDy, UQ) in pure V on top of VSL and VTL.
-- [vsim](https://github.com/vlang-science/vsim) - Physics, robotics, optimal control, and RL simulation in pure V (simulation-only default safety gate).
-- [NeuralNetworks-V-Module](https://github.com/Eliyaan/NeuralNetworks-V-Module) - This is a V module to create neural networks.
 
 ### Serial Communications
 
