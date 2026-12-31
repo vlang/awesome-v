@@ -121,6 +121,7 @@ SDL2 and SDL3 based applications importing `vlang/sdl`.
 - [vspect](https://github.com/zakuro9715/vspect) - A tool to inspect vlang source file. ( Archived )
 - [vsqlite](https://github.com/quaesitor-scientiam/vsqlite) - SQLite CLI and module replacement written in pure V.
 - [vzcc](https://github.com/malisipi/vzcc) - A CLI cross-compiling tool based on Zig CC for V.
+- [witty](https://github.com/witty-terminal/witty) - Native, GPU-accelerated cross-platform terminal emulator and embeddable engine written in V.
 - [zilch](https://github.com/mike-ward/zilch) - An entertaining and amusing simulation of an installer.
 
 ### Editors
