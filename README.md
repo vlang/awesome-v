@@ -113,6 +113,7 @@ SDL2 and SDL3 based applications importing `vlang/sdl`.
 - [vgoogle](https://github.com/changhz/vgoogle) - Make google search on the terminal.
 - [vin](https://github.com/DeoDorqnt387/vin) - A Basic Command Line Interface for V.
 - [vinit](https://github.com/pranavbaburaj/vinit) - A tool to generate v projects.
+- [vlint](https://github.com/rad-ox/vlint) - Static AST and policy linter for V repositories covering C FFI, portability, build recipes, and `-gc none` memory hazards.
 - [vLogQL](https://github.com/lmangani/vLogQL) - A tiny command-line utility to query LogQL APIs.
 - [vlsh](https://github.com/vlshcc/vlsh) - *nix Shell written in V (pipes, plugins, mux mode, etc).
 - [vqrcode](https://github.com/carlosqsilva/vqrcode) - CLI for creating QR Codes.
